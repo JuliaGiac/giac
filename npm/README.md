@@ -6,7 +6,7 @@ computation in browsers, Web Workers and Node.js, with nothing to compile at
 install.
 
 It is built from the [JuliaGiac fork of Giac](https://github.com/JuliaGiac/giac)
-with its Meson build and Emscripten. It bundles Giac 2.1.0 with GMP and MPFR; its version, 200.100.0, encodes
+with its Meson build and Emscripten. It bundles Giac 2.1.0 with GMP and MPFR; its version, 200.100.1, encodes
 Giac's (see [Versions](#versions)).
 
 ```js
@@ -33,7 +33,7 @@ of the giac repository (tags `giac-wasm-vX.Y.Z`), which has the npm tarball and
 a zip of the same files:
 
 ```bash
-npm install https://github.com/JuliaGiac/giac/releases/download/giac-wasm-v200.100.0/giac-wasm-200.100.0.tgz
+npm install https://github.com/JuliaGiac/giac/releases/download/giac-wasm-v200.100.1/giac-wasm-200.100.1.tgz
 ```
 
 In a page, without installing anything, from
@@ -42,7 +42,7 @@ every release (with CORS, and `giac.wasm` as `application/wasm`):
 
 ```html
 <script type="module">
-  import { loadGiac } from 'https://s-celles.github.io/giac-wasm/200.100.0/src/index.mjs';
+  import { loadGiac } from 'https://s-celles.github.io/giac-wasm/200.100.1/src/index.mjs';
   const giac = await loadGiac();
   console.log(giac.eval('factor(x^4-1)'));
 </script>

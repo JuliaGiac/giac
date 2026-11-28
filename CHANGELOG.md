@@ -8,6 +8,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+- **giac-wasm 200.100.1**: the same Giac 2.1.0 as 200.100.0, with
+  `giac-wasm/openmath` (`evalOpenMath`, `giacSource`; the giac-openmath
+  table's format 2, at ece952e: official Content Dictionaries unless
+  `enable` lists others), the renaming of bound variables named as GIAC
+  constants, and their types (`openmath.d.ts`). The zip and tarball gain
+  `src/openmath.mjs`, `src/openmath-table.mjs` and `openmath.d.ts`.
+  (200.100.0 carried `loadGiac`, `evalWithMessages`, `setTimeout` and
+  `giac-wasm/worker`.)
 - **giac-wasm/openmath: `evalOpenMath` and `giacSource`** (#22), OpenMath
   (the OpenMath 2.0 JSON encoding) into GIAC through the giac-openmath table,
   embedded at a commit (`src/openmath-table.mjs`, updated by
